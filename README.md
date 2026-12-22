@@ -15,16 +15,16 @@ Alongside Fashion Store, my work includes a completed auction platform, two ente
 | [Carsties](https://github.com/williamelturk/Carsties) | Completed auction platform with separate auction and search services | .NET, C#, PostgreSQL, MongoDB, EF Core, Docker |
 | [Campus Radar](https://williamelturk.github.io/case-studies/campus-radar-case-study.pdf) | Higher-education performance intelligence platform for a Gulf college network: KPI reporting, student analytics & resource planning (case study PDF) | Next.js 15, TypeScript, .NET 8, EF Core, SQL Server, Redis, Power BI |
 | [WorkForce IQ](https://williamelturk.github.io/case-studies/workforce-iq-case-study.pdf) | Government workforce productivity platform, bilingual EN/AR: data collection, medallion warehouse & executive reporting (case study PDF) | Blazor Server, .NET 8, EF Core, SQL Server, SSIS, MinIO, Power BI |
-| [sfeir-climatec.com](https://sfeir-climatec.com) | Air conditioning & eco-friendly climate solutions in Beirut, for a 47-year-old family business | Next.js 15, TypeScript, Tailwind CSS, Nodemailer |
+| [sfeir-climatec.com](https://sfeir-climatec.com) | Air conditioning & eco-friendly climate solutions in Beirut, for a family business with 55+ years of experience | Next.js 16, React 19, TypeScript, Tailwind CSS, Nodemailer, Docker |
 | [pierrecardinme.com](https://pierrecardinme.com) | Pierre Cardin Middle East's accessories store: leather goods, cigar accessories & writing instruments | WordPress, WooCommerce, Elementor, PHP |
 | [vietrendy.com](https://vietrendy.com) | Designer handbag rental by subscription, delivered across Lebanon | WordPress, WooCommerce, WooCommerce Memberships, PHP |
 | [k3greekproperties.com](https://k3greekproperties.com) | Greek property listings & investment | React |
 | [promoplaceonline.com](https://promoplaceonline.com) | Promotional products catalogue & shop | HTML, CSS, JavaScript, PHP |
 | [kabbanigrouplb.com](https://kabbanigrouplb.com) | Corporate site with project portfolio | HTML, Sass, jQuery |
-| [thessafood.com](https://thessafood.com) | Lebanese potato-stick producer, wholesale & distribution | HTML, CSS, JavaScript |
-| [mcmtradingco.com](https://mcmtradingco.com) | Bakery equipment, installation & spare parts | HTML, CSS, PHP |
-| [ritourstravel.com](https://ritourstravel.com) | Curated travel packages | HTML, CSS, JavaScript |
-| [chiefscabin.online](https://chiefscabin.online) | Restaurant & snack in Yahchouch | HTML, CSS |
+| [thessafood.com](https://thessafood.com) | Lebanese potato-stick producer, wholesale & distribution, with a spam-protected inquiry form | Next.js 16, React 19, TypeScript, Tailwind CSS, Nodemailer, Docker |
+| [mcmtradingco.com](https://mcmtradingco.com) | Industrial bakery machinery, installation & spare parts, with a spam-protected inquiry form | Next.js 16, React 19, TypeScript, Tailwind CSS, Nodemailer, Docker |
+| [ritourstravel.com](https://ritourstravel.com) | Travel packages & tailor-made trips, with offers requested on WhatsApp | Next.js 16, React 19, TypeScript, Tailwind CSS, Docker |
+| [chiefscabinlb.com](https://chiefscabinlb.com) | Mountain restaurant & snack in Yahchouch: menu, gallery & location map | Next.js 16, React 19, TypeScript, Tailwind CSS, Docker |
 
 Source for the sites lives in private repositories. Happy to walk through any of them on request.
 
@@ -33,7 +33,7 @@ Source for the sites lives in private repositories. Happy to walk through any of
 **Frontend:** Next.js, React, TypeScript, Tailwind CSS, Sass, vanilla JS
 **Backend:** .NET / C#, PHP, Node.js
 **Data:** PostgreSQL, MongoDB, Redis
-**Infrastructure:** Docker, Entity Framework Core, Apache
+**Infrastructure:** Docker, self-hosted Coolify, Entity Framework Core, Apache
 
 ## Currently building
 
